@@ -1,16 +1,37 @@
-# React + Vite
+# Interval Pulse
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-intensity interval timer with a futuristic "vibe" aesthetic.
 
-Currently, two official plugins are available:
+## Running Locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1.  Install dependencies:
+    ```bash
+    npm install
+    ```
+2.  Start the development server:
+    ```bash
+    npm run dev
+    ```
 
-## React Compiler
+## Deploying to GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Since this is a local repository, you need to create a repository on GitHub and push this code to it.
 
-## Expanding the ESLint configuration
+1.  Go to [GitHub.com](https://github.com) and create a new repository named `interval-pulse`.
+2.  Do **not** initialize it with a README, .gitignore, or License (we already have them).
+3.  Copy the commands from the "...or push an existing repository from the command line" section. They will look like this:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+    ```bash
+    git remote add origin https://github.com/YOUR_USERNAME/interval-pulse.git
+    git branch -M main
+    git push -u origin main
+    ```
+
+4.  Run those commands in your terminal (inside this folder).
+
+## Deploying to Vercel
+
+1.  Go to [Vercel.com](https://vercel.com) and log in.
+2.  Click "Add New..." -> "Project".
+3.  Import the `interval-pulse` repository you just pushed to GitHub.
+4.  Click "Deploy".
