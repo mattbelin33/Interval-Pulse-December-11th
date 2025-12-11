@@ -1,0 +1,168 @@
+:root {
+  --color-work: #00f0ff;
+  /* Cyan */
+  --color-rest: #ff00ff;
+  /* Magenta */
+  --color-bg: #050505;
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: white;
+  font-family: var(--font-main);
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.5s ease;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+.app-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Pulse Animations */
+@keyframes pulse-work {
+  0% {
+    box-shadow: inset 0 0 50px var(--color-work), 0 0 20px var(--color-work);
+  }
+
+  50% {
+    box-shadow: inset 0 0 150px var(--color-work), 0 0 50px var(--color-work);
+  }
+
+  100% {
+    box-shadow: inset 0 0 50px var(--color-work), 0 0 20px var(--color-work);
+  }
+}
+
+@keyframes pulse-rest {
+  0% {
+    box-shadow: inset 0 0 50px var(--color-rest), 0 0 20px var(--color-rest);
+  }
+
+  50% {
+    box-shadow: inset 0 0 150px var(--color-rest), 0 0 50px var(--color-rest);
+  }
+
+  100% {
+    box-shadow: inset 0 0 50px var(--color-rest), 0 0 20px var(--color-rest);
+  }
+}
+
+.mode-work {
+  animation: pulse-work 2s infinite ease-in-out;
+  color: var(--color-work);
+}
+
+.mode-rest {
+  animation: pulse-rest 2s infinite ease-in-out;
+  color: var(--color-rest);
+}
+
+.mode-idle {
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.1);
+  color: #888;
+}
+
+/* Typography */
+.timer-display {
+  font-size: 25vw;
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 20px currentColor;
+  user-select: none;
+}
+
+.status-label {
+  font-size: 5vw;
+  text-transform: uppercase;
+  letter-spacing: 0.5em;
+  margin-bottom: 2rem;
+  opacity: 0.8;
+  font-weight: 700;
+}
+
+/* Controls */
+.controls {
+  position: absolute;
+  bottom: 10%;
+  display: flex;
+  gap: 2rem;
+  z-index: 10;
+}
+
+button {
+  background: transparent;
+  border: 2px solid currentColor;
+  color: inherit;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.2s;
+  backdrop-filter: blur(5px);
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+  box-shadow: 0 0 15px currentColor;
+}
+
+/* Settings */
+.settings {
+  position: absolute;
+  top: 5%;
+  display: flex;
+  gap: 2rem;
+  z-index: 10;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+input {
+  background: transparent;
+  border: 1px solid currentColor;
+  color: inherit;
+  padding: 0.5rem;
+  width: 60px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-family: inherit;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 10px currentColor;
+}
